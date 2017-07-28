@@ -1,0 +1,1 @@
+hi, app is crashed when i rotate the screen
